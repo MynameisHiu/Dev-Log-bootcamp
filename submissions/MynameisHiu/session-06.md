@@ -147,5 +147,9 @@
 
 
 ## 6. Takeaway
-
+- Kiến trúc dApp 4 lớp: Kết hợp giữa Frontend, Wallet, Smart Contract và Blockchain/RPC Node
+- Đọc (Read) vs Ghi (Write): Đọc dữ liệu qua RPC (eth_call) hoàn toàn miễn phí gas và không cần ký ví, trong khi ghi dữ liệu (transact) làm thay đổi sổ cái, bắt buộc ký ví và chịu phí gas.
+- Phân quyền ví (Connect, Sign, Approve): Kết nối ví chỉ chia sẻ địa chỉ công khai, ký thông điệp giúp xác thực off-chain, còn cấp hạn mức Token (Approve/Allowance) không tự động hủy khi ngắt kết nối website.
+- Vòng đời Giao dịch và Mảnh ghép Web3: Giao dịch trải qua các trạng thái từ Pending đến Success hoặc Revert (khi Revert vẫn tốn gas); kết nối với hạ tầng DeFi, DAO và cầu nối dữ liệu Oracle.
+- Thực hành Smart Contract: Soạn thảo, kiểm thử logic chặn đăng ký trùng lặp của hợp đồng ClassroomSeat.sol trên Remix VM và triển khai thực tế trên Ethereum Sepolia Testnet.
 
